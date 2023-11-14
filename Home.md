@@ -32,7 +32,7 @@ The Datapack was only tested for Minecraft version 1.20.1, and will most likely 
 
 2. Extra Folder
 
-The Datapack files can be one folder too deep in the zipped file, this causes Minecraft to get confused and think there is no Datapack at all because it can't find it. An easy fix for this would be to unzip the Datapack, and check to see if there is more than one folder before you get to the pack.mcmeta file, if there is, you will need to remove the extra folder(s). If the Datapack still doesn't work, it might be in the wrong folder in your Minecraft world and you will have to move it to the Datapacks folder in order for it to load.
+The Datapack files can be one folder too deep in the zipped file, this causes Minecraft to get confused and think there is no Datapack at all because it can't find it. An easy fix for this would be to unzip the Datapack, and check to see if there is more than one folder before you get to the pack.mcmeta file, if there is, you will need to remove the extra folder(s). If the Datapack still doesn't work, it might be in the wrong folder in your Minecraft world/server and you will have to move it to the Datapacks folder in order for it to load.
 
 3. You are using the wrong version of the Datapack
 
