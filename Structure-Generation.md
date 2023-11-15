@@ -38,5 +38,5 @@ Enclosed Features are special areas of the enclosed areas that are unique and re
 
 **Enclosed Tower** - A watchtower connected to the enclosed area, also acts as an intersection and access to the top open part of the enclosed area.
 
-**Main Tower** - A giant watchtower connected to the enclosed area, this acts as the center and starting point of the fortress that will always generate, this segment features some decoration and always contains a Blaze Spawner near the top of the watchtower.
+**Main Tower** - A giant watchtower connected to the enclosed area, this acts as the center and starting point of the fortress that will always generate, this segment features some decoration and always contains a Blaze Spawner near the top of the watchtower, Going away from a well room into the enclosed area will always eventually lead you back to this room.
 
